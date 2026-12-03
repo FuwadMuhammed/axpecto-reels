@@ -1,0 +1,221 @@
+{
+  "title": "The sentence AI can actually quote",
+  "category": "geo-tactics",
+  "summary": "A vague \"passionate about every step\" opener gives AI nothing to quote; rewriting it as one clear who, what, where sentence under each heading makes a page easy to lift into an answer.",
+  "sources": [
+    "Google Search Central: AI features and your website",
+    "Google Search Central: Creating helpful, reliable, people-first content",
+    "Google Search Central: Featured snippets and your website"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "AI can only quote a sentence that makes sense alone.",
+      "kicker": "GEO tactic",
+      "headline": "A quotable sentence stands",
+      "reveal": "alone",
+      "stamp": "QUOTE",
+      "mood": "surprised"
+    },
+    {
+      "type": "browser",
+      "voice": "Stride and Co. is a made up shoe shop. Its top line says: we are passionate about every step. Nice. But it says nothing.",
+      "kicker": "Before",
+      "url": "stride-co.example",
+      "title": "Welcome",
+      "reaction": "?",
+      "visitor": true,
+      "emph": [
+        "nothing"
+      ],
+      "mood": "puzzled",
+      "on": {
+        "page": "shop",
+        "visitor": "top"
+      }
+    },
+    {
+      "type": "chat",
+      "voice": "An assistant needs a clear line to lift into an answer. Here it finds none, so it quotes another shop.",
+      "kicker": "The problem",
+      "question": "Best shoe fitting in Leeds?",
+      "assistants": [
+        "ChatGPT"
+      ],
+      "answerTitle": "Another shop",
+      "answerSub": "Example answer",
+      "emph": [
+        "clear"
+      ],
+      "mood": "think",
+      "on": {
+        "ask": "assistant",
+        "answer": "quotes"
+      }
+    },
+    {
+      "type": "cards",
+      "voice": "Assistants that search the web often pull short passages, not whole pages. A clear passage is easy to pick.",
+      "kicker": "Why it works",
+      "cards": [
+        {
+          "big": "1",
+          "label": "Page is found",
+          "line": "Crawler reads it"
+        },
+        {
+          "big": "2",
+          "label": "Passage is picked",
+          "line": "One clear line"
+        },
+        {
+          "big": "3",
+          "label": "Answer is written",
+          "line": "Source may be cited"
+        }
+      ],
+      "highlight": [
+        1
+      ],
+      "emph": [
+        "passages"
+      ],
+      "mood": "smile",
+      "on": {
+        "highlight": "clear"
+      }
+    },
+    {
+      "type": "versus",
+      "voice": "Now rewrite it. Stride and Co. is a running shoe shop in Leeds that fits every pair. Who, what, where.",
+      "kicker": "After",
+      "headline": {
+        "left": "Vague",
+        "sign": "→",
+        "right": "Quotable"
+      },
+      "left": {
+        "title": "Before",
+        "sub": "We love every step",
+        "icon": "warning"
+      },
+      "right": {
+        "title": "After",
+        "sub": "Shoe shop in Leeds",
+        "icon": "check"
+      },
+      "emph": [
+        "Leeds"
+      ],
+      "mood": "happy",
+      "on": {
+        "right": "running"
+      }
+    },
+    {
+      "type": "checklist",
+      "voice": "Try this. Answer first, under every heading. Use your full name, place and service. Keep it to two sentences.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Answer first",
+          "detail": "Under every heading",
+          "icon": "quote"
+        },
+        {
+          "title": "Say the full name",
+          "detail": "Business, place, service",
+          "icon": "map"
+        },
+        {
+          "title": "Keep it short",
+          "detail": "Two sentences each",
+          "icon": "clock"
+        }
+      ],
+      "emph": [
+        "Answer"
+      ],
+      "mood": "wink",
+      "on": {
+        "items": [
+          "Answer",
+          "full",
+          "two"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "voice": "Want to see what AI really says about you? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Try Axpecto",
+      "question": "What does AI say about you?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": true
+        }
+      ],
+      "mood": "smile",
+      "on": {
+        "brand": "Axpecto",
+        "rows": "recommended"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Many pages open with a warm line that says nothing. AI assistants that search the web often pull short passages, so a clear sentence with who, what and where is easier to use. Put the answer first under each heading, name your business in full, and keep it short. Check what AI says about you at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#generativeengineoptimization",
+      "#answerengineoptimization",
+      "#aisearch",
+      "#seo"
+    ],
+    "youtubeTitle": "The one sentence style AI can actually quote",
+    "xText": "AI can only quote a sentence that makes sense alone. Put the answer first, name your business in full, keep it short. axpecto.com",
+    "keywords": [
+      "generative engine optimization",
+      "answer engine optimization",
+      "how to get cited by AI",
+      "quotable content for AI",
+      "write content for AI answers",
+      "AI search content tips",
+      "answer first writing"
+    ]
+  },
+  "carousel": {
+    "cover": "Is your page easy for AI to quote?",
+    "slides": [
+      {
+        "title": "Vague openers give AI nothing",
+        "body": "\"We are passionate about every step\" sounds nice, but it has no fact an assistant can lift into an answer."
+      },
+      {
+        "title": "Systems often use passages",
+        "body": "Search-based assistants tend to pull short passages from pages, so a clear passage is easier to pick."
+      },
+      {
+        "title": "Write who, what, where",
+        "body": "\"Stride & Co. is a running shoe shop in Leeds that fits every pair.\" One sentence that stands alone."
+      },
+      {
+        "title": "Three checks for today",
+        "body": "Answer first under each heading. Use your full name, place and service. Keep each answer to two sentences."
+      }
+    ],
+    "caption": "A clear sentence beats a warm one when AI builds an answer. Rewrite your page openers so each one works alone, then see how assistants respond. You can check it at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "One sentence AI can quote, and one it can't."
+  }
+}
