@@ -1,0 +1,241 @@
+{
+  "title": "The quiet file that hides your site from AI",
+  "category": "technical",
+  "summary": "Three quiet technical blockers (robots rules, JavaScript-only content, missing sitemap or canonical) can keep AI crawlers from reading a site, and each can be checked in minutes.",
+  "sources": [
+    "OpenAI documentation: Overview of OpenAI Crawlers (GPTBot, OAI-SearchBot, ChatGPT-User)",
+    "Google Search Central: Introduction to robots.txt",
+    "Google Search Central: Understand JavaScript SEO basics",
+    "Google Search Central: How to specify a canonical URL",
+    "Google Search Central: Build and submit a sitemap"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "One line in a text file can make your site invisible.",
+      "kicker": "Technical",
+      "headline": "One text line can make you",
+      "reveal": "invisible.",
+      "stamp": "robots",
+      "mood": "surprised"
+    },
+    {
+      "type": "browser",
+      "voice": "It lives at robots.txt. A Disallow rule tells a crawler to stay out. Sometimes it is added by accident, for every bot.",
+      "kicker": "The file",
+      "url": "stride.example/robots.txt",
+      "title": "robots.txt",
+      "hidden": "User-agent: * Disallow: /",
+      "crawler": true,
+      "reaction": "!",
+      "on": {
+        "crawler": "crawler",
+        "hidden": "Disallow"
+      },
+      "emph": [
+        "Disallow",
+        "crawler"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "cards",
+      "voice": "Three quiet blockers. A robots rule. Content that needs JavaScript. And no sitemap or canonical tag.",
+      "kicker": "Three blockers",
+      "cards": [
+        {
+          "big": "TXT",
+          "label": "A robots rule",
+          "line": "Bots told to stay out"
+        },
+        {
+          "big": "JS",
+          "label": "JavaScript-only content",
+          "line": "Page looks empty"
+        },
+        {
+          "big": "MAP",
+          "label": "No sitemap or canonical",
+          "line": "No clear path"
+        }
+      ],
+      "highlight": [
+        0,
+        1,
+        2
+      ],
+      "on": {
+        "cards": [
+          "robots",
+          "JavaScript",
+          "sitemap"
+        ]
+      },
+      "mood": "think"
+    },
+    {
+      "type": "browser",
+      "voice": "You see a full shop. But some crawlers do not run JavaScript, so they may get only an empty page. Your words never reach them.",
+      "kicker": "JavaScript",
+      "url": "stride.example",
+      "title": "Stride & Co.",
+      "hidden": "<div id=app></div> Nothing else",
+      "visitor": true,
+      "crawler": true,
+      "reaction": "?",
+      "on": {
+        "visitor": "see",
+        "crawler": "crawlers",
+        "hidden": "empty"
+      },
+      "emph": [
+        "JavaScript",
+        "empty"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "versus",
+      "voice": "One company can run several bots. OpenAI documents GPTBot for training and OAI-SearchBot for search. Blocking one does not block the other.",
+      "kicker": "Different bots",
+      "headline": {
+        "left": "Training",
+        "sign": "≠",
+        "right": "Search"
+      },
+      "left": {
+        "title": "GPTBot",
+        "sub": "Model training",
+        "icon": "memory"
+      },
+      "right": {
+        "title": "SearchBot",
+        "sub": "Search answers",
+        "icon": "search"
+      },
+      "on": {
+        "left": "GPTBot",
+        "right": "OAI-SearchBot"
+      },
+      "emph": [
+        "GPTBot",
+        "training"
+      ],
+      "mood": "wink"
+    },
+    {
+      "type": "checklist",
+      "voice": "Check today. Read every rule in robots.txt. View page source and look for your words. Confirm a sitemap and canonical tags.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Read your robots.txt",
+          "detail": "Look for broad Disallow rules",
+          "icon": "code"
+        },
+        {
+          "title": "View the page source",
+          "detail": "Are your words in the HTML?",
+          "icon": "page"
+        },
+        {
+          "title": "Confirm sitemap, canonicals",
+          "detail": "One clear URL per page",
+          "icon": "map"
+        }
+      ],
+      "on": {
+        "items": [
+          "robots.txt",
+          "source",
+          "sitemap"
+        ]
+      },
+      "emph": [
+        "source",
+        "sitemap"
+      ],
+      "mood": "smile"
+    },
+    {
+      "type": "cta",
+      "voice": "Want to see what AI really says about you? Try Axpecto. It checks if AI crawlers can reach your site, and asks what your customers ask.",
+      "kicker": "Try Axpecto",
+      "question": "What does AI say about you?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": true
+        }
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "asks"
+      },
+      "emph": [
+        "crawlers"
+      ],
+      "mood": "happy"
+    }
+  ],
+  "post": {
+    "caption": "Your site can look perfect to people and still be unreadable to AI. A broad robots.txt rule, content that only loads with JavaScript, or a missing sitemap and canonical tag can all keep crawlers out. The fix starts with three quick checks. See how AI sees your business at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#technicalseo",
+      "#aisearch",
+      "#generativeengineoptimization",
+      "#robotstxt"
+    ],
+    "youtubeTitle": "The quiet technical thing that hides your site from AI",
+    "xText": "A single robots.txt line, or content that only loads with JavaScript, can keep AI crawlers from reading your site. Three quick checks: axpecto.com",
+    "keywords": [
+      "robots.txt for AI crawlers",
+      "block GPTBot",
+      "AI crawlers JavaScript",
+      "technical SEO for AI",
+      "generative engine optimization",
+      "canonical tags",
+      "XML sitemap",
+      "AI visibility"
+    ]
+  },
+  "carousel": {
+    "cover": "The quiet file that can hide your site from AI",
+    "slides": [
+      {
+        "title": "One line can block everything",
+        "body": "In robots.txt, User-agent: * with Disallow: / tells every crawler to stay out. It is often left over by mistake."
+      },
+      {
+        "title": "JavaScript-only content",
+        "body": "Some crawlers do not run JavaScript. If your words load only after it runs, they may see an empty page."
+      },
+      {
+        "title": "Bots have different jobs",
+        "body": "OpenAI documents GPTBot for training and OAI-SearchBot for search. Blocking one does not block the other."
+      },
+      {
+        "title": "Sitemap and canonical tags",
+        "body": "A sitemap lists your pages. A canonical tag names the main URL. Together they remove guesswork."
+      },
+      {
+        "title": "Check it today",
+        "body": "Read robots.txt, view the page source, and confirm your sitemap and canonicals are in place."
+      }
+    ],
+    "caption": "Being invisible to AI is often a technical accident, not a content problem. Check your robots.txt rules, your page source and your sitemap first. To see how AI crawlers and answers treat your site, visit axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "One text line can hide your whole site from AI"
+  }
+}
