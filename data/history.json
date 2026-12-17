@@ -39,6 +39,6 @@
     "title": "The quiet file that hides your site from AI",
     "category": "technical",
     "summary": "Three quiet technical blockers (robots rules, JavaScript-only content, missing sitemap or canonical) can keep AI crawlers from reading a site, and each can be checked in minutes.",
-    "status": "rendered"
+    "status": "posted"
   }
 ]
