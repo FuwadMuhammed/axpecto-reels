@@ -40,5 +40,12 @@
     "category": "technical",
     "summary": "Three quiet technical blockers (robots rules, JavaScript-only content, missing sitemap or canonical) can keep AI crawlers from reading a site, and each can be checked in minutes.",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-20-2030",
+    "title": "The button AI agents cannot find",
+    "category": "agents",
+    "summary": "AI agents that book, price-check and fill forms need real buttons, labelled fields and text prices; a button that only looks like a button can be invisible to them.",
+    "status": "rendered"
   }
 ]
