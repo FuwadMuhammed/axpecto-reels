@@ -47,5 +47,12 @@
     "category": "agents",
     "summary": "AI agents that book, price-check and fill forms need real buttons, labelled fields and text prices; a button that only looks like a button can be invisible to them.",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-21-2030",
+    "title": "The SEO trick nobody could see",
+    "category": "seo-history",
+    "summary": "Early SEOs hid keywords in white-on-white text; search engines learned to compare what visitors see with what crawlers read, and the same lesson applies to AI answers: put the clear answer in plain visible text.",
+    "status": "rendered"
   }
 ]
