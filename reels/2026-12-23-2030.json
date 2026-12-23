@@ -1,0 +1,274 @@
+{
+  "title": "The secret AI tag myth",
+  "category": "myths",
+  "summary": "Myth: a special tag or file gets you into AI answers; like the old keywords meta tag story, Google says none is needed for AI Overviews, only indexing and snippet eligibility.",
+  "sources": [
+    "Google Search Central Blog: Google does not use the keywords meta tag in web ranking (September 2009)",
+    "Google Search Central: AI features and your website",
+    "llms.txt proposal by Jeremy Howard: The /llms.txt file (2024)"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "The secret tag for Google's AI answers is a myth.",
+      "kicker": "SEO myth",
+      "headline": "The secret AI tag is a",
+      "reveal": "myth.",
+      "emph": [
+        "secret",
+        "myth"
+      ],
+      "mood": "wink"
+    },
+    {
+      "type": "browser",
+      "voice": "Years ago, sites stuffed a hidden keywords tag, hoping to rank higher.",
+      "kicker": "The old trick",
+      "url": "stride-co.example",
+      "title": "Stride & Co. Shoes",
+      "hidden": "keywords: shoes, cheap shoes, best shoes, shoes, shoes",
+      "crawler": true,
+      "emph": [
+        "hidden",
+        "keywords"
+      ],
+      "on": {
+        "hidden": "hidden",
+        "crawler": "stuffed"
+      },
+      "mood": "think"
+    },
+    {
+      "type": "timeline",
+      "voice": "In two thousand nine, Google said its web search ignores that tag. Now people hunt for an AI version.",
+      "kicker": "Then and now",
+      "events": [
+        {
+          "year": "1990s",
+          "label": "Keyword tags get stuffed"
+        },
+        {
+          "year": "2009",
+          "label": "Google: we ignore them"
+        },
+        {
+          "year": "Today",
+          "label": "The hunt for an AI tag"
+        }
+      ],
+      "emph": [
+        "ignores",
+        "AI"
+      ],
+      "on": {
+        "events": [
+          "In",
+          "ignores",
+          "Now"
+        ]
+      },
+      "mood": "puzzled"
+    },
+    {
+      "type": "chat",
+      "voice": "But Google's own guide says AI Overviews need no special markup or new AI files.",
+      "kicker": "The docs",
+      "question": "Do I need a special tag for AI?",
+      "assistants": [
+        "AI Overviews"
+      ],
+      "answerTitle": "No special markup",
+      "answerSub": "Example, based on Google's docs",
+      "emph": [
+        "no",
+        "markup"
+      ],
+      "on": {
+        "ask": "guide",
+        "answer": "need"
+      },
+      "mood": "surprised"
+    },
+    {
+      "type": "versus",
+      "voice": "What a page needs is basic. It must be indexed, and allowed to show a snippet. That earns eligibility, not a spot.",
+      "kicker": "The turn",
+      "headline": {
+        "left": "Eligible",
+        "sign": "≠",
+        "right": "Chosen"
+      },
+      "left": {
+        "title": "Eligible",
+        "sub": "Indexed, with a snippet",
+        "icon": "check"
+      },
+      "right": {
+        "title": "Chosen",
+        "sub": "Not promised to anyone",
+        "icon": "star"
+      },
+      "emph": [
+        "indexed",
+        "snippet",
+        "eligibility"
+      ],
+      "on": {
+        "left": "indexed",
+        "right": "spot",
+        "headline": "eligibility"
+      },
+      "mood": "think"
+    },
+    {
+      "type": "checklist",
+      "voice": "So check today. Is your page indexed? Are snippets allowed? Are key facts written as text?",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Page is indexed",
+          "detail": "Use URL Inspection",
+          "icon": "search"
+        },
+        {
+          "title": "Snippets are allowed",
+          "detail": "Look for nosnippet rules",
+          "icon": "quote"
+        },
+        {
+          "title": "Key facts are text",
+          "detail": "Not only inside images",
+          "icon": "page"
+        }
+      ],
+      "emph": [
+        "indexed",
+        "snippets",
+        "text"
+      ],
+      "on": {
+        "items": [
+          "indexed",
+          "snippets",
+          "facts"
+        ]
+      },
+      "mood": "smile"
+    },
+    {
+      "type": "cards",
+      "voice": "And llms.txt? It's only a proposal. Don't count on assistants reading it.",
+      "kicker": "And llms.txt?",
+      "cards": [
+        {
+          "big": "TXT",
+          "label": "llms.txt",
+          "line": "A proposed convention"
+        },
+        {
+          "big": "AI",
+          "label": "Assistants may not read it",
+          "line": "Do the basics first"
+        }
+      ],
+      "highlight": [
+        0
+      ],
+      "emph": [
+        "proposal"
+      ],
+      "on": {
+        "cards": [
+          "llms.txt",
+          "assistants"
+        ],
+        "highlight": "proposal"
+      },
+      "mood": "puzzled"
+    },
+    {
+      "type": "cta",
+      "voice": "What does AI say about you? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Your turn",
+      "question": "What does AI say about you?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": false
+        },
+        {
+          "assistant": "AI Overviews",
+          "ok": true
+        }
+      ],
+      "emph": [
+        "Axpecto",
+        "recommended"
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "asks"
+      },
+      "mood": "happy"
+    }
+  ],
+  "post": {
+    "caption": "Site owners once stuffed the keywords meta tag, and in 2009 Google said its web search ignores it. Today many people look for a secret AI tag, but Google says AI Overviews need no special markup or AI files. Start with the basics: an indexed page, snippets allowed and key facts in text. See how AI answers talk about your business at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#seo",
+      "#aisearch",
+      "#generativeengineoptimization",
+      "#technicalseo"
+    ],
+    "youtubeTitle": "Is there a secret tag for AI answers? An SEO myth, explained",
+    "xText": "The secret tag for Google's AI Overviews is a myth. Check the basics first: indexed, snippets allowed, key facts in text. axpecto.com",
+    "keywords": [
+      "how to appear in AI Overviews",
+      "AI Overviews SEO",
+      "meta keywords tag",
+      "llms.txt",
+      "generative engine optimization",
+      "SEO myths",
+      "technical SEO checklist"
+    ]
+  },
+  "carousel": {
+    "cover": "Is there a secret tag for AI answers?",
+    "slides": [
+      {
+        "title": "The old magic tag",
+        "body": "Sites once stuffed the keywords meta tag. In 2009, Google said its web search ignores it."
+      },
+      {
+        "title": "The new myth",
+        "body": "Google says AI Overviews and AI Mode need no special markup or new AI text files."
+      },
+      {
+        "title": "Eligible is not chosen",
+        "body": "A page must be indexed and able to show a snippet. Even then, it may not appear."
+      },
+      {
+        "title": "What about llms.txt?",
+        "body": "It is a proposed convention. Don't assume AI assistants follow it."
+      },
+      {
+        "title": "Check today",
+        "body": "Is the page indexed? Are snippets allowed? Are your key facts written as real text?"
+      }
+    ],
+    "caption": "Before you go hunting for an AI shortcut, check the basics on your most important page. Swipe through to see what Google actually says. More at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "The secret AI tag everyone wants. Does it exist?"
+  }
+}

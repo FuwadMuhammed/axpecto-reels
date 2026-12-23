@@ -54,5 +54,12 @@
     "category": "seo-history",
     "summary": "Early SEOs hid keywords in white-on-white text; search engines learned to compare what visitors see with what crawlers read, and the same lesson applies to AI answers: put the clear answer in plain visible text.",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-23-2030",
+    "title": "The secret AI tag myth",
+    "category": "myths",
+    "summary": "Myth: a special tag or file gets you into AI answers; like the old keywords meta tag story, Google says none is needed for AI Overviews, only indexing and snippet eligibility.",
+    "status": "rendered"
   }
 ]
