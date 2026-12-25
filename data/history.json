@@ -61,5 +61,12 @@
     "category": "myths",
     "summary": "Myth: a special tag or file gets you into AI answers; like the old keywords meta tag story, Google says none is needed for AI Overviews, only indexing and snippet eligibility.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-25-2030",
+    "title": "Quoted by AI, but your rival wins",
+    "category": "mentioned-vs-cited",
+    "summary": "A made-up shoe shop's guide is used as an AI source while a rival gets recommended, showing that being cited and being mentioned can happen separately.",
+    "status": "rendered"
   }
 ]
