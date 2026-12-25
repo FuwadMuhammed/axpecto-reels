@@ -1,0 +1,236 @@
+{
+  "title": "The button AI agents cannot find",
+  "category": "agents",
+  "summary": "AI agents that book, price-check and fill forms need real buttons, labelled fields and text prices; a button that only looks like a button can be invisible to them.",
+  "sources": [
+    "OpenAI: Introducing Operator (AI agent that uses a browser to complete tasks)",
+    "OpenAI: Introducing ChatGPT agent",
+    "W3C WAI: Web Accessibility Tutorials, Forms: labeling controls",
+    "MDN Web Docs: the button element and accessible names"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "A button you can see may not exist for an AI agent.",
+      "kicker": "AI agents",
+      "headline": "For an AI agent, it may not",
+      "reveal": "exist.",
+      "stamp": "2026",
+      "mood": "surprised"
+    },
+    {
+      "type": "browser",
+      "voice": "People now send AI agents to find a price, book, or fill a form. The agent opens your page and must work out what to press.",
+      "kicker": "The task",
+      "url": "stride-co.example/book",
+      "title": "Stride & Co.",
+      "visitor": true,
+      "reaction": "?",
+      "on": {
+        "page": "page",
+        "visitor": "agent"
+      },
+      "emph": [
+        "press"
+      ],
+      "mood": "think"
+    },
+    {
+      "type": "versus",
+      "voice": "Agents often read a page's code, not just the picture. A styled box with no label looks fine to you. To an agent, it may be nothing.",
+      "kicker": "The turn",
+      "headline": {
+        "left": "Looks",
+        "sign": "≠",
+        "right": "Is"
+      },
+      "left": {
+        "title": "Looks like",
+        "sub": "A styled box, no label",
+        "icon": "search"
+      },
+      "right": {
+        "title": "Is a button",
+        "sub": "Real, labelled control",
+        "icon": "code"
+      },
+      "on": {
+        "left": "box",
+        "right": "nothing"
+      },
+      "emph": [
+        "code",
+        "nothing"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "chat",
+      "voice": "Ask an assistant to book Friday. It finds the shop, then gets stuck. No clear button, so it gives up or guesses.",
+      "kicker": "Example",
+      "question": "Book Stride & Co. for Friday",
+      "assistants": [
+        "ChatGPT"
+      ],
+      "answerTitle": "Could not finish",
+      "answerSub": "Example: no clear button found",
+      "on": {
+        "ask": "assistant",
+        "answer": "stuck"
+      },
+      "emph": [
+        "stuck"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "cards",
+      "voice": "Common blockers: a price inside an image, form fields with no labels, and a login or puzzle before any answer.",
+      "kicker": "Blockers",
+      "cards": [
+        {
+          "big": "IMG",
+          "label": "Price inside an image",
+          "line": "Put it in plain text"
+        },
+        {
+          "big": "Aa",
+          "label": "Fields with no labels",
+          "line": "Which box is the email?"
+        },
+        {
+          "big": "Lock",
+          "label": "Login before the answer",
+          "line": "Show the basics first"
+        }
+      ],
+      "highlight": [
+        0,
+        1,
+        2
+      ],
+      "on": {
+        "cards": [
+          "image",
+          "labels",
+          "login"
+        ]
+      },
+      "emph": [
+        "image",
+        "labels"
+      ],
+      "mood": "think"
+    },
+    {
+      "type": "checklist",
+      "voice": "Check today. Use real buttons. Label every field. Write prices as text. Then try your own booking using only the keyboard.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Use real buttons and links",
+          "detail": "Not styled boxes",
+          "icon": "code"
+        },
+        {
+          "title": "Label every form field",
+          "detail": "Name, email, date",
+          "icon": "check"
+        },
+        {
+          "title": "Write prices as text",
+          "detail": "Visible without a login",
+          "icon": "page"
+        }
+      ],
+      "on": {
+        "items": [
+          "buttons",
+          "field",
+          "text"
+        ]
+      },
+      "emph": [
+        "buttons",
+        "keyboard"
+      ],
+      "mood": "smile"
+    },
+    {
+      "type": "cta",
+      "voice": "Want to see if AI agents can use your site? Try Axpecto. It checks if AI can reach and use your site.",
+      "kicker": "Your turn",
+      "question": "Can AI use your site?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": true
+        }
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "AI"
+      },
+      "emph": [
+        "Axpecto"
+      ],
+      "mood": "happy"
+    }
+  ],
+  "post": {
+    "caption": "AI agents now open websites to find prices, book and fill forms. But a button that only looks like a button, a price hidden in an image or a field with no label can stop them. Use real buttons, label your fields, write prices as text, then try your own booking with only the keyboard. See how AI sees your site at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#aiagents",
+      "#aisearch",
+      "#technicalseo",
+      "#generativeengineoptimization"
+    ],
+    "youtubeTitle": "Why an AI agent may not see your Book button",
+    "xText": "A button you can see may not exist for an AI agent. Real buttons, labelled fields and text prices make a site usable. axpecto.com",
+    "keywords": [
+      "AI agents website",
+      "make website usable by AI agents",
+      "AI agent booking forms",
+      "accessible forms labels",
+      "AI visibility",
+      "generative engine optimization",
+      "technical SEO",
+      "agentic web"
+    ]
+  },
+  "carousel": {
+    "cover": "The button AI agents can't see",
+    "slides": [
+      {
+        "title": "Agents do tasks now",
+        "body": "AI agents can open a site to find a price, book or fill a form for a person."
+      },
+      {
+        "title": "Looks is not the same as is",
+        "body": "A styled box with no label looks like a button to you. Agents often read the code, where it may be nothing."
+      },
+      {
+        "title": "Three common blockers",
+        "body": "Prices only inside images, form fields with no labels, and logins or puzzles before any answer."
+      },
+      {
+        "title": "Check it today",
+        "body": "Use real buttons, label every field, write prices as text. Then try booking using only your keyboard."
+      }
+    ],
+    "caption": "Your site may work for people and still fail an AI agent. The fix often starts with plain basics: real buttons, labelled fields and text prices. Check how AI sees your business at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "The Book button AI agents can't find"
+  }
+}
