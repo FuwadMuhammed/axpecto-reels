@@ -68,5 +68,12 @@
     "category": "mentioned-vs-cited",
     "summary": "A made-up shoe shop's guide is used as an AI source while a rival gets recommended, showing that being cited and being mentioned can happen separately.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-27-2030",
+    "title": "Open online, locked in real life",
+    "category": "local",
+    "summary": "AI can tell customers a shop is open on a holiday when only its weekly hours are published; set dated special hours everywhere and clear old notices.",
+    "status": "rendered"
   }
 ]
