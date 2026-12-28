@@ -75,5 +75,12 @@
     "category": "local",
     "summary": "AI can tell customers a shop is open on a holiday when only its weekly hours are published; set dated special hours everywhere and clear old notices.",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-28-2030",
+    "title": "One question, many searches",
+    "category": "ai-search",
+    "summary": "AI search can split one customer question into several smaller searches (query fan-out), so a business can be found or missed on each detail.",
+    "status": "rendered"
   }
 ]
