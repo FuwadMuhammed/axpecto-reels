@@ -1,0 +1,234 @@
+{
+  "title": "The SEO trick nobody could see",
+  "category": "seo-history",
+  "summary": "Early SEOs hid keywords in white-on-white text; search engines learned to compare what visitors see with what crawlers read, and the same lesson applies to AI answers: put the clear answer in plain visible text.",
+  "sources": [
+    "Google Search Central: Spam policies for Google web search (hidden text and links)",
+    "Google Search Central: Creating helpful, reliable, people-first content",
+    "Google Search Central: AI features and your website"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "The best SEO trick was invisible. People hid words on their pages, and search engines read every one.",
+      "kicker": "SEO history",
+      "headline": "The best SEO trick was",
+      "reveal": "invisible",
+      "stamp": "OLD",
+      "mood": "wink"
+    },
+    {
+      "type": "browser",
+      "voice": "Picture a shoe shop page. People see a clean page. But white words hide on a white background, and a crawler reads every one.",
+      "kicker": "The trick",
+      "url": "stride-shoes.example",
+      "title": "Stride & Co.",
+      "hidden": "cheap shoes best shoes buy shoes cheap shoes best shoes",
+      "crawler": true,
+      "visitor": true,
+      "reaction": "?",
+      "on": {
+        "page": "page",
+        "visitor": "People",
+        "hidden": "white",
+        "crawler": "crawler"
+      },
+      "emph": [
+        "white",
+        "crawler"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "ranking",
+      "voice": "It worked. Pages with the most repeated keywords climbed. So everyone copied them, and results got worse.",
+      "kicker": "It worked",
+      "query": "cheap running shoes",
+      "results": [
+        "bigshoes.example",
+        "shoedeals.example",
+        "runfast.example",
+        "stride-shoes.example",
+        "footworld.example"
+      ],
+      "highlight": 3,
+      "to": 0,
+      "on": {
+        "list": "Pages",
+        "move": "climbed"
+      },
+      "emph": [
+        "climbed",
+        "worse"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "versus",
+      "voice": "Then search engines began to compare what a visitor sees with what a crawler reads. Google's guidelines now call hidden text spam.",
+      "kicker": "The fix",
+      "headline": {
+        "left": "Visitor",
+        "sign": "≠",
+        "right": "Crawler"
+      },
+      "left": {
+        "title": "Visitor",
+        "sub": "What people see",
+        "icon": "page"
+      },
+      "right": {
+        "title": "Crawler",
+        "sub": "What bots read",
+        "icon": "robot"
+      },
+      "on": {
+        "headline": "compare",
+        "left": "visitor",
+        "right": "crawler"
+      },
+      "emph": [
+        "compare",
+        "hidden"
+      ],
+      "mood": "think"
+    },
+    {
+      "type": "chat",
+      "voice": "Today, an assistant reads your page, then answers a customer. If the clear answer is not on the page, it has nothing to quote.",
+      "kicker": "Same lesson",
+      "question": "Best shoes for flat feet?",
+      "assistants": [
+        "ChatGPT",
+        "Perplexity"
+      ],
+      "answerTitle": "Stride & Co. fits well",
+      "answerSub": "Example answer, made up",
+      "links": true,
+      "on": {
+        "links": "assistant",
+        "ask": "customer",
+        "answer": "quote"
+      },
+      "emph": [
+        "clear",
+        "quote"
+      ],
+      "mood": "smile"
+    },
+    {
+      "type": "checklist",
+      "voice": "Check three things. Is your key answer plain, visible text? Can crawlers reach it? Does a person see what a bot sees?",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Answer in plain text",
+          "detail": "Visible, not hidden or in images",
+          "icon": "quote"
+        },
+        {
+          "title": "Crawlers can reach it",
+          "detail": "Not blocked by robots.txt",
+          "icon": "robot"
+        },
+        {
+          "title": "Same page for all",
+          "detail": "People and bots see the same",
+          "icon": "check"
+        }
+      ],
+      "on": {
+        "items": [
+          "plain",
+          "crawlers",
+          "person"
+        ]
+      },
+      "emph": [
+        "plain",
+        "crawlers"
+      ],
+      "mood": "happy"
+    },
+    {
+      "type": "cta",
+      "voice": "Want to see what AI really says about you? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Try Axpecto",
+      "question": "What does AI say about you?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": true
+        },
+        {
+          "assistant": "AI Overviews",
+          "ok": false
+        }
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "recommended"
+      },
+      "emph": [
+        "Axpecto"
+      ],
+      "mood": "smile"
+    }
+  ],
+  "post": {
+    "caption": "Early SEO had a trick: hide keywords in white text on a white background. Crawlers read it, people never saw it, and for a while it worked. Then search engines learned to compare what visitors see with what bots read. The lesson holds for AI answers too: put your clear answer in plain, visible text. Check how AI sees your business at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#seo",
+      "#seohistory",
+      "#aisearch",
+      "#generativeengineoptimization"
+    ],
+    "youtubeTitle": "The SEO trick nobody could see, and what it teaches AI search",
+    "xText": "Early SEOs hid keywords in white text on white pages. Search engines caught on. The lesson still applies to AI answers. axpecto.com",
+    "keywords": [
+      "hidden text SEO",
+      "keyword stuffing history",
+      "history of SEO",
+      "Google spam policies",
+      "generative engine optimization",
+      "AI citations",
+      "AI crawlers",
+      "answer engine optimization"
+    ]
+  },
+  "carousel": {
+    "cover": "The SEO trick nobody could see",
+    "slides": [
+      {
+        "title": "The old trick",
+        "body": "Early SEOs hid keywords in white text on a white background. Crawlers read them. Visitors never saw them."
+      },
+      {
+        "title": "It worked, then it did not",
+        "body": "Repeated keywords lifted pages, so everyone copied it and results got worse. Search engines began to compare page views."
+      },
+      {
+        "title": "Today's rules say no",
+        "body": "Google's spam policies name hidden text as a violation. What people see should match what bots read."
+      },
+      {
+        "title": "The lesson for AI answers",
+        "body": "Assistants read your page to answer customers. Put the clear answer in plain, visible text they can quote."
+      }
+    ],
+    "caption": "Hidden keywords once beat the system, until search engines learned to compare what people and crawlers see. The same honesty helps with AI answers: say it clearly, in the open. See how AI describes your business at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "The old SEO trick that nobody could see"
+  }
+}

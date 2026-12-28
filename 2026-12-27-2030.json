@@ -1,0 +1,241 @@
+{
+  "title": "Open online, locked in real life",
+  "category": "local",
+  "summary": "AI can tell customers a shop is open on a holiday when only its weekly hours are published; set dated special hours everywhere and clear old notices.",
+  "sources": [
+    "Google Business Profile Help: Set special hours",
+    "Google Search Central: Local business (LocalBusiness) structured data, openingHoursSpecification",
+    "Google Search Central: AI features and your website"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "AI can say you are open while your door is locked.",
+      "kicker": "Holiday trap",
+      "headline": "AI says open. Your door is",
+      "reveal": "locked.",
+      "stamp": "JAN 1",
+      "emph": [
+        "open",
+        "locked"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "chat",
+      "voice": "Someone asks AI if Crumb and Co is open on New Year's Day. It may say yes, after finding only your normal weekly hours.",
+      "kicker": "Example",
+      "question": "Is Crumb & Co. open on New Year's Day?",
+      "assistants": [
+        "ChatGPT",
+        "Gemini"
+      ],
+      "answerTitle": "Yes, open 8 to 6",
+      "answerSub": "Example answer from weekly hours",
+      "on": {
+        "ask": "asks",
+        "answer": "yes"
+      },
+      "emph": [
+        "weekly",
+        "hours"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "versus",
+      "voice": "Many owners miss this. Weekly hours and holiday hours are separate facts. Publish only one, and machines may guess the other.",
+      "kicker": "The turn",
+      "headline": {
+        "left": "Weekly",
+        "sign": "≠",
+        "right": "Holiday"
+      },
+      "left": {
+        "title": "Weekly",
+        "sub": "Your normal week",
+        "icon": "clock"
+      },
+      "right": {
+        "title": "Holiday",
+        "sub": "Exact dates that differ",
+        "icon": "warning"
+      },
+      "on": {
+        "left": "Weekly",
+        "right": "holiday",
+        "headline": "separate"
+      },
+      "emph": [
+        "separate",
+        "guess"
+      ],
+      "mood": "think"
+    },
+    {
+      "type": "browser",
+      "voice": "Old pages linger too. Last year's holiday notice can still be online, and AI search may pick it up.",
+      "kicker": "Old news",
+      "url": "crumbandco.example/news",
+      "title": "Last year's holidays",
+      "crawler": true,
+      "reaction": "?",
+      "on": {
+        "page": "notice",
+        "crawler": "AI"
+      },
+      "emph": [
+        "Old",
+        "online"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "checklist",
+      "voice": "So check three things today. Set special hours on your Google Business Profile. Match them on your website. Then update old notices.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Set special hours",
+          "detail": "On your Google Business Profile",
+          "icon": "clock"
+        },
+        {
+          "title": "Match your website",
+          "detail": "Same dates, same times",
+          "icon": "page"
+        },
+        {
+          "title": "Update old notices",
+          "detail": "Or remove outdated ones",
+          "icon": "check"
+        }
+      ],
+      "on": {
+        "items": [
+          "special",
+          "website",
+          "notices"
+        ]
+      },
+      "emph": [
+        "special",
+        "Match",
+        "update"
+      ],
+      "mood": "smile"
+    },
+    {
+      "type": "cards",
+      "voice": "Bonus for your developer: Google documents code, called structured data, that marks special hours with start and end dates.",
+      "kicker": "Bonus",
+      "cards": [
+        {
+          "big": "CODE",
+          "label": "Structured data",
+          "line": "Hours machines can read"
+        },
+        {
+          "big": "DATE",
+          "label": "Special hours",
+          "line": "Start and end dates"
+        }
+      ],
+      "highlight": [
+        1
+      ],
+      "on": {
+        "cards": [
+          "code",
+          "special"
+        ],
+        "highlight": "dates"
+      },
+      "emph": [
+        "structured",
+        "data",
+        "dates"
+      ],
+      "mood": "wink"
+    },
+    {
+      "type": "cta",
+      "voice": "What does AI tell your customers? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Your turn",
+      "question": "What does AI say about you?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": true
+        }
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "recommended"
+      },
+      "emph": [
+        "Axpecto",
+        "recommended"
+      ],
+      "mood": "happy"
+    }
+  ],
+  "post": {
+    "caption": "Your shop can look open online while the door is locked. Weekly hours and holiday hours are separate facts, so publish dated special hours on your business profile and your website, and update old notices. To see how your business shows up in AI answers, visit axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#localseo",
+      "#aisearch",
+      "#answerengineoptimization",
+      "#smallbusiness"
+    ],
+    "youtubeTitle": "Why AI might say you're open when you're closed",
+    "xText": "Weekly hours and holiday hours are separate facts. If you only publish one, AI may guess the other. axpecto.com",
+    "keywords": [
+      "holiday hours local SEO",
+      "Google Business Profile special hours",
+      "local business AI answers",
+      "opening hours structured data",
+      "local SEO checklist",
+      "answer engine optimization"
+    ]
+  },
+  "carousel": {
+    "cover": "AI says you're open. Are you?",
+    "slides": [
+      {
+        "title": "Two different facts",
+        "body": "Your weekly hours describe a normal week. Holiday hours describe the dates that break the pattern."
+      },
+      {
+        "title": "The gap",
+        "body": "If only weekly hours are online, an AI answer may tell a customer you are open on a day you are closed."
+      },
+      {
+        "title": "Set special hours",
+        "body": "Add holiday dates to your Google Business Profile, and show the same times on your website."
+      },
+      {
+        "title": "Clear old notices",
+        "body": "Last year's holiday message can still be online. Update it or remove it."
+      },
+      {
+        "title": "Mark it up",
+        "body": "Google documents structured data for special opening hours, with start and end dates."
+      }
+    ],
+    "caption": "A quick holiday check for local businesses: do your profile and website agree on the days you close? Save this for the next public holiday, and visit axpecto.com to see how AI answers talk about your business."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "AI says you're open. Your door says otherwise."
+  }
+}

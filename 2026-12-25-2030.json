@@ -1,0 +1,248 @@
+{
+  "title": "Quoted by AI, but your rival wins",
+  "category": "mentioned-vs-cited",
+  "summary": "A made-up shoe shop's guide is used as an AI source while a rival gets recommended, showing that being cited and being mentioned can happen separately.",
+  "sources": [
+    "Google Search Central: AI features and your website",
+    "OpenAI Help Center: ChatGPT search",
+    "Perplexity Help Center: How does Perplexity work?"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "AI can quote your page and still recommend your rival.",
+      "kicker": "The twist",
+      "headline": "AI can quote you and pick your",
+      "reveal": "rival.",
+      "mood": "surprised",
+      "emph": [
+        "quote",
+        "rival"
+      ]
+    },
+    {
+      "type": "browser",
+      "voice": "Picture Stride and Co., a made-up shoe shop. It writes a great guide to choosing running shoes.",
+      "kicker": "Example",
+      "url": "strideandco.example",
+      "title": "Running shoe guide",
+      "visitor": true,
+      "mood": "smile",
+      "emph": [
+        "guide"
+      ],
+      "on": {
+        "page": "shop",
+        "visitor": "guide"
+      }
+    },
+    {
+      "type": "chat",
+      "voice": "Later, someone asks AI where to buy a pair. In this example, the answer uses that guide, but recommends another shop.",
+      "kicker": "Example answer",
+      "question": "Where should I buy running shoes?",
+      "assistants": [
+        "Perplexity"
+      ],
+      "answerTitle": "Try PaceHouse",
+      "answerSub": "Source: strideandco.example",
+      "mood": "puzzled",
+      "emph": [
+        "guide",
+        "another"
+      ],
+      "on": {
+        "ask": "asks",
+        "answer": "answer"
+      }
+    },
+    {
+      "type": "versus",
+      "voice": "Cited means your page was a source. Mentioned means your name is in the answer, sometimes just from the model's memory.",
+      "kicker": "The gap",
+      "headline": {
+        "left": "Cited",
+        "sign": "≠",
+        "right": "Mentioned"
+      },
+      "left": {
+        "title": "Cited",
+        "sub": "Your page is a source",
+        "icon": "link"
+      },
+      "right": {
+        "title": "Mentioned",
+        "sub": "Your name is in the answer",
+        "icon": "chat"
+      },
+      "mood": "think",
+      "emph": [
+        "source",
+        "name",
+        "memory"
+      ],
+      "on": {
+        "headline": "Cited",
+        "left": "page",
+        "right": "Mentioned"
+      }
+    },
+    {
+      "type": "cards",
+      "voice": "So there are three gaps to look for. Named without a link, linked without your name, or missing completely.",
+      "kicker": "Which are you?",
+      "cards": [
+        {
+          "big": "1",
+          "label": "Named, not linked",
+          "line": "Your page isn't shown"
+        },
+        {
+          "big": "2",
+          "label": "Linked, not named",
+          "line": "Your page feeds it"
+        },
+        {
+          "big": "3",
+          "label": "Missing completely",
+          "line": "No name and no link"
+        }
+      ],
+      "highlight": [
+        1
+      ],
+      "mood": "think",
+      "emph": [
+        "link",
+        "name",
+        "missing"
+      ],
+      "on": {
+        "cards": [
+          "Named",
+          "linked",
+          "missing"
+        ],
+        "highlight": "completely"
+      }
+    },
+    {
+      "type": "checklist",
+      "voice": "Cited but not named? Check that the page clearly says who you are, what you sell, and where. Then ask AI again, and read the names, not only the sources.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "Say who you are",
+          "detail": "Put your business name on the page",
+          "icon": "page"
+        },
+        {
+          "title": "Say what and where",
+          "detail": "What you sell and where you are",
+          "icon": "map"
+        },
+        {
+          "title": "Ask AI again",
+          "detail": "Read the names and the sources",
+          "icon": "search"
+        }
+      ],
+      "mood": "smile",
+      "emph": [
+        "who",
+        "names",
+        "sources"
+      ],
+      "on": {
+        "items": [
+          "who",
+          "sell",
+          "ask"
+        ]
+      }
+    },
+    {
+      "type": "cta",
+      "voice": "Want to know which case you are in? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Your turn",
+      "question": "Does AI name you or a rival?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": false
+        },
+        {
+          "assistant": "AI Overviews",
+          "ok": true
+        }
+      ],
+      "mood": "wink",
+      "emph": [
+        "Axpecto",
+        "recommended"
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "recommended"
+      }
+    }
+  ],
+  "post": {
+    "caption": "Your page can be a source in an AI answer while another business gets the recommendation. Being cited and being mentioned are two different things, so check both. Read the names in the answer, then the sources under it. See how your business shows up at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#aisearch",
+      "#answerengineoptimization",
+      "#generativeengineoptimization",
+      "#seo"
+    ],
+    "youtubeTitle": "AI can quote your page and still recommend your rival",
+    "xText": "AI can use your page as a source and still recommend someone else. Cited and mentioned are not the same thing, so check both. axpecto.com",
+    "keywords": [
+      "AI citations vs brand mentions",
+      "cited but not recommended by AI",
+      "AI visibility",
+      "answer engine optimization",
+      "generative engine optimization",
+      "how to get recommended by AI"
+    ]
+  },
+  "carousel": {
+    "cover": "Quoted by AI, but your rival gets picked?",
+    "slides": [
+      {
+        "title": "Two different wins",
+        "body": "Cited means your page is used as a source. Mentioned means your name appears in the answer."
+      },
+      {
+        "title": "They can split",
+        "body": "Example: AI uses Stride & Co.'s shoe guide as a source, but recommends another shop."
+      },
+      {
+        "title": "Memory counts too",
+        "body": "A model can name a business from what it learned in training, with no link to its website."
+      },
+      {
+        "title": "Make your page clear",
+        "body": "Say who you are, what you sell and where. A helpful guide should not leave readers guessing."
+      },
+      {
+        "title": "Check both",
+        "body": "Ask AI what customers ask. Note which names appear, then which sources are listed."
+      }
+    ],
+    "caption": "A link under an AI answer is not the same as a recommendation inside it. Swipe to see how the two can split and what to check today. Find out how AI sees your business at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "AI used your page. So why did it pick your rival?"
+  }
+}

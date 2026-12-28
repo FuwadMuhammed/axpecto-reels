@@ -1,0 +1,282 @@
+{
+  "title": "One question, many searches",
+  "category": "ai-search",
+  "summary": "AI search can split one customer question into several smaller searches (query fan-out), so a business can be found or missed on each detail.",
+  "sources": [
+    "Google Search Central: AI features and your website",
+    "Google, The Keyword: AI Mode in Google Search, updates from Google I/O 2025",
+    "Google, The Keyword: Generative AI in Search, May 2024",
+    "OpenAI Help Center: ChatGPT search"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "voice": "Ask AI one question, and it may run many searches.",
+      "kicker": "AI search",
+      "headline": "One question can be",
+      "reveal": "many",
+      "stamp": "1 = ?",
+      "emph": [
+        "many",
+        "searches"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "timeline",
+      "voice": "Google was known for ten blue links. In twenty twenty four, AI Overviews began writing answers. Then came AI Mode.",
+      "kicker": "Then and now",
+      "events": [
+        {
+          "year": "1998",
+          "label": "Google and its blue links"
+        },
+        {
+          "year": "2024",
+          "label": "AI Overviews in the US"
+        },
+        {
+          "year": "2025",
+          "label": "AI Mode rolls out"
+        }
+      ],
+      "on": {
+        "events": [
+          "links",
+          "Overviews",
+          "Mode"
+        ]
+      },
+      "emph": [
+        "answers"
+      ],
+      "mood": "smile"
+    },
+    {
+      "type": "chat",
+      "voice": "Say someone asks for a running shop for flat feet, open Sunday.",
+      "kicker": "Example",
+      "question": "Running shop for flat feet, open Sunday?",
+      "assistants": [
+        "AI Overviews",
+        "ChatGPT"
+      ],
+      "answerTitle": "Try Stride & Co.",
+      "answerSub": "Example: flat feet, open Sunday",
+      "on": {
+        "ask": "asks",
+        "answer": "Sunday"
+      },
+      "emph": [
+        "flat",
+        "Sunday"
+      ],
+      "mood": "think"
+    },
+    {
+      "type": "cards",
+      "voice": "AI can split that up: flat feet shoes, shops nearby, Sunday hours. Google calls this query fan-out.",
+      "kicker": "Behind the scenes",
+      "cards": [
+        {
+          "big": "1",
+          "label": "Shoes for flat feet",
+          "line": "What fits the need?"
+        },
+        {
+          "big": "2",
+          "label": "Running shops nearby",
+          "line": "Who is close?"
+        },
+        {
+          "big": "3",
+          "label": "Sunday opening hours",
+          "line": "Who is open?"
+        }
+      ],
+      "highlight": [
+        0,
+        1,
+        2
+      ],
+      "on": {
+        "cards": [
+          "flat",
+          "nearby",
+          "Sunday"
+        ],
+        "highlight": "fan-out"
+      },
+      "emph": [
+        "query",
+        "fan-out"
+      ],
+      "mood": "surprised"
+    },
+    {
+      "type": "versus",
+      "voice": "The twist: you can be found, or missed, on each small search.",
+      "kicker": "The turn",
+      "headline": {
+        "left": "1 question",
+        "sign": "→",
+        "right": "Many"
+      },
+      "left": {
+        "title": "Big question",
+        "sub": "What the customer asks",
+        "icon": "chat"
+      },
+      "right": {
+        "title": "Small ones",
+        "sub": "What AI may search",
+        "icon": "search"
+      },
+      "on": {
+        "headline": "twist",
+        "left": "found",
+        "right": "small"
+      },
+      "emph": [
+        "found",
+        "missed"
+      ],
+      "mood": "wink"
+    },
+    {
+      "type": "browser",
+      "voice": "A great shop that never posts its Sunday hours leaves that one unanswered.",
+      "kicker": "The gap",
+      "url": "stride.example",
+      "title": "Flat feet fitting",
+      "visitor": true,
+      "crawler": true,
+      "reaction": "?",
+      "on": {
+        "page": "shop",
+        "visitor": "great",
+        "crawler": "never"
+      },
+      "emph": [
+        "Sunday",
+        "unanswered"
+      ],
+      "mood": "puzzled"
+    },
+    {
+      "type": "checklist",
+      "voice": "So list the small questions behind your big one. Answer each in plain text. Check your page is indexed.",
+      "kicker": "Check today",
+      "items": [
+        {
+          "title": "List the small questions",
+          "detail": "Needs, place, opening hours",
+          "icon": "search"
+        },
+        {
+          "title": "Answer each one plainly",
+          "detail": "In visible text on your site",
+          "icon": "page"
+        },
+        {
+          "title": "Check it is indexed",
+          "detail": "Use Google Search Console",
+          "icon": "check"
+        }
+      ],
+      "on": {
+        "items": [
+          "list",
+          "Answer",
+          "indexed"
+        ]
+      },
+      "emph": [
+        "list",
+        "Answer",
+        "indexed"
+      ],
+      "mood": "happy"
+    },
+    {
+      "type": "cta",
+      "voice": "Who does AI name? Try Axpecto. It asks AI what your customers ask, and shows who gets recommended.",
+      "kicker": "Your turn",
+      "question": "Who does AI name?",
+      "rows": [
+        {
+          "assistant": "ChatGPT",
+          "ok": true
+        },
+        {
+          "assistant": "Perplexity",
+          "ok": false
+        },
+        {
+          "assistant": "Gemini",
+          "ok": false
+        },
+        {
+          "assistant": "AI Overviews",
+          "ok": true
+        }
+      ],
+      "on": {
+        "brand": "Axpecto",
+        "rows": "name"
+      },
+      "emph": [
+        "Axpecto",
+        "recommended"
+      ],
+      "mood": "smile"
+    }
+  ],
+  "post": {
+    "caption": "One customer question can turn into several searches behind the scenes. Google calls this query fan-out in AI Overviews and AI Mode. List the small questions your customers really have, answer them in plain text, and check your pages are indexed. See how your business shows up in AI at axpecto.com.",
+    "hashtags": [
+      "#axpecto",
+      "#aisearch",
+      "#generativeengineoptimization",
+      "#answerengineoptimization",
+      "#seo"
+    ],
+    "youtubeTitle": "You Ask AI One Question. It May Run Many Searches.",
+    "xText": "One question to AI can become several searches. Can your pages answer the small ones too? axpecto.com",
+    "keywords": [
+      "query fan-out",
+      "Google AI Mode SEO",
+      "how to appear in AI Overviews",
+      "how AI search chooses sources",
+      "generative engine optimization",
+      "answer engine optimization",
+      "AI search visibility"
+    ]
+  },
+  "carousel": {
+    "cover": "One question. How many searches?",
+    "slides": [
+      {
+        "title": "AI can split your question",
+        "body": "Google says AI Overviews and AI Mode may run several related searches to build one answer. It calls this query fan-out."
+      },
+      {
+        "title": "An example",
+        "body": "\"A running shop for flat feet, open Sunday\" could become searches about shoe fit, nearby shops and opening hours."
+      },
+      {
+        "title": "Why it matters",
+        "body": "Your business can be found, or missed, on each small search, not only on the big question."
+      },
+      {
+        "title": "What to check",
+        "body": "List the details customers ask about. Answer them in visible text. Make sure the page is indexed."
+      }
+    ],
+    "caption": "Behind one AI answer there may be many searches. Swipe to see what that means for your pages and what to check first. Find out how AI sees your business at axpecto.com."
+  },
+  "story": {
+    "kicker": "New reel",
+    "line": "You asked AI once. How many times did it search?"
+  }
+}
